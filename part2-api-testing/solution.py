@@ -19,7 +19,6 @@ class TestJSONPlaceholderAPI:
         assert response_data["name"] is not None
         assert response_data["email"] is not None
 
-
     """
     Note: the last step of this test will attempt to verify the creation of a post. JSONPlaceholder doesn't actually do that, so this test will fail. That is expected behavior.
     """
